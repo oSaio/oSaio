@@ -14,6 +14,14 @@
 - 🧠 Coursework in operating systems, data warehousing, wireless communications and information retrieval
 - 💼 Open to internships and freelance work
 
+## Live sites
+
+| Site | Link | Code |
+| :--- | :--- | :--- |
+| 💼 **Portfolio**: who I am and what I've built | [osaio.github.io/Portfolio](https://osaio.github.io/Portfolio/) | [Repo](https://github.com/oSaio/Portfolio) |
+| 🟢 **Simon**: how many colours can you remember? | [osaio.github.io/Simons-game](https://osaio.github.io/Simons-game/) | [Repo](https://github.com/oSaio/Simons-game) |
+| 🎲 **Dice**: refresh to roll against a friend | [osaio.github.io/Dice-game](https://osaio.github.io/Dice-game/) | [Repo](https://github.com/oSaio/Dice-game) |
+
 ## What I work with
 
 <p>
@@ -69,11 +77,6 @@ My team analysed every police-reported road accident in Great Britain in 2025. I
 
 **No.** In our data, 26.1% of accidents in the rain were severe, against 26.8% in fine weather. Speed and unlit roads mattered far more.
 </details>
-
-## Take a break
-
-🟢 [**Simon**](https://osaio.github.io/Simons-game/): how many colours can you remember?<br>
-🎲 [**Dice**](https://osaio.github.io/Dice-game/): refresh to roll against a friend
 
 ## My contributions
 
